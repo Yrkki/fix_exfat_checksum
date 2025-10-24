@@ -1,0 +1,345 @@
+PS C:\Users\Jorich\source\repos\python\fix_exfat_checksum> . .\zero-size-on-disk.ps1
+N:\Samsung A54\Recovered\Root
+FullName                                                                                              Type    Size SizeOnDisk ExitCode
+--------                                                                                              ----    ---- ---------- --------
+N:\Samsung A54\Recovered\Root\APOD\A+Long+Storm+System+on+Saturn.jpg                                  image      0          0        1
+N:\Samsung A54\Recovered\Root\Auto\scv_1541770581335-2067097559.jpg                                   image 382092     382092        1
+N:\Samsung A54\Recovered\Root\DCIM\Camera\.temp-20240606_200627515_0.mp4                              video      0          0        1
+N:\Samsung A54\Recovered\Root\DCIM\Camera\.temp-20250411_160301064_0.mp4                              video    762        762        1
+N:\Samsung A54\Recovered\Root\DCIM\Camera\20241023_235801.gif                                         image  91803          0        1
+N:\Samsung A54\Recovered\Root\DCIM\Stamps\Virtual Guest Passport Stamp_Psyche_Final-1~2.png           image  84740      84740        1
+N:\Samsung A54\Recovered\Root\Download\Dropbox downloads\magnification.png                            image 156582     156582        1
+N:\Samsung A54\Recovered\Root\Pictures\.thumbnails\1000087149.jpg                                     image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130 (1).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130 (2).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130.jpeg             image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130(copy).jpeg       image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130 (1).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130 (2).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130.jpeg             image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130(copy).jpeg       image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130 (1).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130 (2).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130.jpeg             image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130(copy).jpeg       image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130 (1).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130 (2).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130.jpeg             image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130(copy).jpeg       image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151 (1).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151 (2).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151(copy).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137 (1).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137 (2).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137(copy).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110 (1).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110 (2).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110(copy).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422 (1).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422 (2).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422(copy).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736 (1).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736 (2).jpeg           image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736(copy).jpeg         image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_984454511583565.jpeg               image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152911967529130.jpeg            image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152917968739130.jpeg            image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152917973184130.jpeg            image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152918067574130.jpeg            image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216321345151.jpeg              image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216461345137.jpeg              image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216731345110.jpeg              image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216944678422.jpeg              image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_822612401128736.jpeg              image      0          0        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144439.jpg       image 235872     235872        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144440.jpg       image 231528     231528        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221229.jpg       image 230705     230705        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221233.jpg       image 228307     228307        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20140105_171150.jpg       image 139309     139309        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2014-01-04 13.53.22.jpg image 203243     203243        1
+N:\Samsung A54\Recovered\Root\Pictures\Screenshots\2013-09-09 03.49.07.png                            image     48         48        1
+
+
+N:\Samsung A54\Recovered\Root\DCIM\Stamps
+FullName                                                                                    Type   Size SizeOnDisk ExitCode
+--------                                                                                    ----   ---- ---------- --------
+N:\Samsung A54\Recovered\Root\DCIM\Stamps\Virtual Guest Passport Stamp_Psyche_Final-1~2.png image 84740      84740        1
+
+
+N:\Jorich
+FullName                                                                                                                Type   Size SizeOnDisk ExitCode
+--------                                                                                                                ----   ---- ---------- --------
+N:\Jorich\CHARLIE-BROWN\Data\C\Users\Jorich\source\repos\R\dsbook\ml\img\finishedEnvelope (2023_05_14 00_37_18 UTC).jpg image 16320       8192        1
+
+
+N:\Po
+FullName                                                                                                                Type   Size SizeOnDisk ExitCode
+--------                                                                                                                ----   ---- ---------- --------
+N:\Po\Users\Jorich\Desktop\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\gradient.jpg                        image 33651      16384        1
+N:\Po\Users\Jorich\Desktop\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\arrow_1.gif             image 33664      16384        1
+N:\Po\Users\Jorich\Desktop\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\column_2_bg_no_head.gif image 33676      16384        1
+N:\Po\Users\Jorich\Desktop\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\nav_bg3.png             image 33664      16384        1
+
+
+N:\Samsung A54
+$ grep '          0   ............        1' N__Samsung\ A54
+N:\Samsung A54\Recovered\Root\APOD\A+Long+Storm+System+on+Saturn.jpg                                                                           image          0          0              0        1
+N:\Samsung A54\Recovered\Root\DCIM\Camera\.temp-20240606_200627515_0.mp4                                                                       video          0          0              0        1
+N:\Samsung A54\Recovered\Root\DCIM\Camera\20241023_235801.gif                                                                                  image      91803          0          91803        1
+N:\Samsung A54\Recovered\Root\Pictures\.thumbnails\1000087149.jpg                                                                              image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130 (1).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130 (2).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130.jpeg                                                      image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152911967529130(copy).jpeg                                                image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130 (1).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130 (2).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130.jpeg                                                      image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917968739130(copy).jpeg                                                image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130 (1).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130 (2).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130.jpeg                                                      image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152917973184130(copy).jpeg                                                image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130 (1).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130 (2).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130.jpeg                                                      image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_10152918067574130(copy).jpeg                                                image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151 (1).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151 (2).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216321345151(copy).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137 (1).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137 (2).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216461345137(copy).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110 (1).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110 (2).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216731345110(copy).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422 (1).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422 (2).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_787216944678422(copy).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736 (1).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736 (2).jpeg                                                    image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_822612401128736(copy).jpeg                                                  image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger\Received\received_984454511583565.jpeg                                                        image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152911967529130.jpeg                                                     image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152917968739130.jpeg                                                     image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152917973184130.jpeg                                                     image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_10152918067574130.jpeg                                                     image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216321345151.jpeg                                                       image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216461345137.jpeg                                                       image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216731345110.jpeg                                                       image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_787216944678422.jpeg                                                       image          0          0              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Messenger sent pics\received_822612401128736.jpeg                                                       image          0          0              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\APOD\A+Long+Storm+System+on+Saturn.jpg                            image          0          0              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\DCIM\Camera\.temp-20240606_200627515_0.mp4                        video          0          0              0        1
+
+
+N:\Samsung A54\Recovered\Root\Auto
+FullName                                                            Type    Size SizeOnDisk SizeDifference ExitCode
+--------                                                            ----    ---- ---------- -------------- --------
+N:\Samsung A54\Recovered\Root\Auto\scv_1541770581335-2067097559.jpg image 382092     382092              0        1
+
+
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics
+FullName                                                                                        Type    Size SizeOnDisk SizeDifference ExitCode
+--------                                                                                        ----    ---- ---------- -------------- --------
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144439.jpg image 235872     235872              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144440.jpg image 231528     231528              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221229.jpg image 230705     230705              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221233.jpg image 228307     228307              0        1
+N:\Samsung A54\Recovered\Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20140105_171150.jpg image 139309     139309              0        1
+
+
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Auto
+FullName                                                                                                           Type    Size SizeOnDisk SizeDifference ExitCode
+--------                                                                                                           ----    ---- ---------- -------------- --------
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Auto\scv_1541770581335-2067097559.jpg image 382092     382092              0        1
+
+
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics
+FullName                                                                                                                                       Type      Size SizeOnDisk SizeDifference ExitCode
+--------                                                                                                                                       ----      ---- ---------- -------------- --------
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144435.mp4 video  8616073    8445952         170121        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144439.jpg image   235872     235872              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144440.jpg image   231528     231528              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131230_144506.mp4 video 32638318   32411648         226670        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221225.mp4 video 16579883   16424960         154923        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221229.jpg image   230705     230705              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20131231_221233.jpg image   228307     228307              0        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20140101_000115.mp4 video  2528366    2510848          17518        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 pics\20140105_171150.jpg image   139309     139309              0        1
+
+
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics
+FullName                                                                                                                                             Type       Size SizeOnDisk SizeDifference ExitCode
+--------                                                                                                                                             ----       ---- ---------- -------------- --------
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2013-12-30 12.44.40.mp4 video   8616073    7720960         895113        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2013-12-30 12.45.23.mp4 video  32638318   32129024         509294        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2013-12-31 20.12.34.mp4 video  16579883   16363520         216363        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2013-12-31 22.01.17.mp4 video   2528366    2510848          17518        1
+N:\Samsung A54\Sandisk 512GB\DMDE image recovered\$Volume 01 - ExFAT 0\$Root\Pictures\Moved pics\Camera pics\c Note 3 s pics\2014-01-04 11.53.42.mp4 video 130363862  129118208        1245654        1
+
+
+N:\Tinky-Winky
+FullName                                                                                                                                                                         Type     Size SizeOnDisk SizeDifference ExitCode
+--------                                                                                                                                                                         ----     ---- ---------- -------------- --------
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonCapture.bmp                                                                                         image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonChannels.bmp                                                                                        image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonFreqDn.bmp                                                                                          image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonFreqUp.bmp                                                                                          image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonScheduler.bmp                                                                                       image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\ButtonSettings.bmp                                                                                        image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderBrightnessImageVRuler.bmp                                                                           image    1706       1706              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderBrightnessImageVThumb.bmp                                                                           image    1490       1490              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderContrastImageVRuler.bmp                                                                             image    1706       1706              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderContrastImageVThumb.bmp                                                                             image    1490       1490              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderSaturationImageVRuler.bmp                                                                           image    1706       1706              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderSaturationImageVThumb.bmp                                                                           image    1490       1490              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\Creative\SliderVolumeImageVThumb.bmp                                                                               image    1490       1490              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\HiFi\CheckBoxOn.bmp                                                                                                image    1738       1738              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\ChnlDnBtnDown.bmp                                                                                      image    2014       2014              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\ChnlDnC.bmp                                                                                            image    2014       2014              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\ChnlDnMouseOver.bmp                                                                                    image    2014       2014              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\ChnlUpBtnDown.bmp                                                                                      image    2014       2014              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\ChnlUpMouseOver.bmp                                                                                    image    2014       2014              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\SliderImageHRuler.bmp                                                                                  image    7586       4096           3490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ASVzzz\FlyDS\Skins\MediaPlayer\SliderImageHThumb.bmp                                                                                  image    1870       1870              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ds4\DATA2\MOVIES\TEST1.AVI                                                                                                            video       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\ds4\docs\IMAGES\TOOLBAR.BMP                                                                                                           image  134078      40960          93118        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\A17EARTH.BMP                                                                                                           image  159880     143360          16520        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\FULLMOON.BMP                                                                                                           image  194988     143360          51628        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\GALILEO.BMP                                                                                                            image  291240     204800          86440        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\GASPRA.BMP                                                                                                             image  308278     245760          62518        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\HPLANET.BMP                                                                                                            image  109302      32768          76534        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\HST.BMP                                                                                                                image  144160      90112          54048        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\IDA.BMP                                                                                                                image  257080     176128          80952        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\JUPITER.BMP                                                                                                            image  148900      98304          50596        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\M1.BMP                                                                                                                 image   52292      36864          15428        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\M13.BMP                                                                                                                image  130968      81920          49048        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\M83.BMP                                                                                                                image  204174     188416          15758        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\MERCURY.BMP                                                                                                            image  264420     176128          88292        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\NEPTUNE.BMP                                                                                                            image  139480     139264            216        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\PLUTO.BMP                                                                                                              image  110200      69632          40568        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\SATURN.BMP                                                                                                             image  308280     217088          91192        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\URANUS.BMP                                                                                                             image  308280     208896          99384        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\VENUS.BMP                                                                                                              image  180430      86016          94414        1
+N:\Tinky-Winky\Archive\Program Files (x86)\hp3full\IMAGES\VENUSC.BMP                                                                                                             image  177414     143360          34054        1
+N:\Tinky-Winky\Archive\Program Files (x86)\InstallShield\InstallShield for Microsoft Visual C++ 6\Program\SDBITMAP.BMP                                                           image   60374      24576          35798        1
+N:\Tinky-Winky\Archive\Program Files (x86)\NUnit 2.2\src\uikit\Gray.jpg                                                                                                          image     164        164              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\NUnit 2.2\src\uikit\Green.jpg                                                                                                         image     164        164              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\NUnit 2.2\src\uikit\Red.jpg                                                                                                           image     164        164              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\NUnit 2.2\src\uikit\Yellow.jpg                                                                                                        image     164        164              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\129015.jpg                                                                                                                   image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\139749.jpg                                                                                                                   image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\140421.jpg                                                                                                                   image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\18511.jpg                                                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\3596.jpg                                                                                                                     image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\36118.jpg                                                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\38553.jpg                                                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\49413.jpg                                                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\55268.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\58750.jpg                                                                                                                    image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\65333.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\67728.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\71597.jpg                                                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\76065.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\80642.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\81785.jpg                                                                                                                    image   29874      16384          13490        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\92260.jpg                                                                                                                    image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\sicq\img\93248.jpg                                                                                                                    image   31779      16384          15395        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                                                                 image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                                                                 image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\Joro2\az2.JPG                                                                                    image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\m38sf\1214525086.jpg                                                                             image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\m38sf\17112007_001_.jpg                                                                          image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\_fucker\240498l633148269296318730.jpeg                                                           image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\_fucker\240498l633244151712870111.jpeg                                                           image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\_fucker\azsb..bmp                                                                                image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian\users\default\downloads\IRC\_nadyrven\cam_2_nud_dras.JPG                                                                     image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\plugins\image_cache\plugin-av.dll.png                                                                                    image    2805       2805              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\plugins\image_cache\plugin-rendezvous.dll.png                                                                            image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\plugins\image_cache\plugin-upnp.dll.png                                                                                  image    2664       2664              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                                                             image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                                                             image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Trillian BAD\users\default\downloads\IRC\Joro2\az2.JPG                                                                                image       0          0              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Ulead Systems\Ulead VideoStudio 9.0\clogo1.bmp                                                                                        image   21538      20480           1058        1
+N:\Tinky-Winky\Archive\Program Files (x86)\Ulead Systems\Ulead VideoStudio 9.0\clogo2.bmp                                                                                        image    8186       8186              0        1
+N:\Tinky-Winky\Archive\Program Files (x86)\UT2003Demo\Help\InstallerLogo.bmp                                                                                                     image   29286      20480           8806        1
+N:\Tinky-Winky\Archive\Program Files (x86)\UT2003Demo\Help\UT2003Logo.bmp                                                                                                        image  197686      94208         103478        1
+N:\Tinky-Winky\Archive\Users\Jorich\Downloads\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\gradient.jpg                                                              image   33651      16384          17267        1
+N:\Tinky-Winky\Archive\Users\Jorich\Downloads\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\arrow_1.gif                                                   image   33664      16384          17280        1
+N:\Tinky-Winky\Archive\Users\Jorich\Downloads\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\column_2_bg_no_head.gif                                       image   33676      16384          17292        1
+N:\Tinky-Winky\Archive\Users\Jorich\Downloads\WNDR3700_CDv2.0_230-10613-02\bin\ParentalControls\images\backgrounds\nav_bg3.png                                                   image   33664      16384          17280        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Desktop Background.bmp                                                                                                          image 5760054    2670592        3089462        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\My Webs\Perdono-Tiziano Ferro\_vti_cnf\ferro.5.jpg                                                                              image     513        513              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\New Folder\Pictures\New Folder\cap014.bmp                                                                                       image  418230     417792            438        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\New Folder\Pictures\New Folder\cap015.bmp                                                                                       image  418230     417792            438        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                                          image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                                          image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian\users\default\downloads\IRC\Joro2\az2.JPG                                                             image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian - Copy\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                                   image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian - Copy\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                                   image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Trillian - Copy\users\default\downloads\IRC\Joro2\az2.JPG                                                      image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-aim.dll.png                                   image    2935       2935              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-av.dll.png                                    image    2805       2805              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-irc.dll.png                                   image    1974       1974              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-jabber.dll.png                                image    1977       1977              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-msn.dll.png                                   image    1969       1969              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-rendezvous.dll.png                            image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-upnp.dll.png                                  image    2664       2664              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\plugins\image_cache\plugin-yahoo.dll.png                                 image    1918       1918              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif             image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp             image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\cache\icon_emoticon.png                                    image    4720       4720              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\cache\icon_skin.png                                        image    4049       4049              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\cache\plugin.48.{030EB6E4-7BC6-4b0d-8C57-DA728FD89F8F}.png image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\cache\splash_pro.png                                       image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\cache\tmp19169.jpg                                         image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Desktop\Trillian\users\default\downloads\IRC\Joro2\az2.JPG                                image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Trillian\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                     image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Trillian\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                     image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\Vista Maurice backup\Trillian\users\default\downloads\IRC\Joro2\az2.JPG                                        image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-aim.dll.png                                               image    2935       2935              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-av.dll.png                                                image    2805       2805              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-irc.dll.png                                               image    1974       1974              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-jabber.dll.png                                            image    1977       1977              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-msn.dll.png                                               image    1969       1969              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-rendezvous.dll.png                                        image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-upnp.dll.png                                              image    2664       2664              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\plugins\image_cache\plugin-yahoo.dll.png                                             image    1918       1918              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\buddyicons\assets\ICQ-146601221-1157615255.gif                         image    2048       2048              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\buddyicons\assets\ICQ-195107825-1146469737.bmp                         image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\cache\icon_emoticon.png                                                image    4720       4720              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\cache\icon_skin.png                                                    image    4049       4049              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\cache\plugin.48.{030EB6E4-7BC6-4b0d-8C57-DA728FD89F8F}.png             image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\cache\splash_pro.png                                                   image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\cache\tmp19169.jpg                                                     image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Trillian backups\VistaRTM Desktop\Trillian\users\default\downloads\IRC\Joro2\az2.JPG                                            image       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Ulead VideoStudio\UVS030~2.MPG                                                                                                  video       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Documents\Ulead VideoStudio\9.0\UVS051207-003.MPG                                                                                         video       0          0              0        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Music\5nizza\5`nizza\5`NIZZA (Pyatnitza) - 01 - Soldat.mpeg                                                                               video 4635252    4546560          88692        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Music\5nizza\5`nizza\5`NIZZA (Pyatnitza) - 03 - Yamayka.mpeg                                                                              video 5906684    5906432            252        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Pictures\icb\1466.bmp                                                                                                                     image   79872      77824           2048        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Pictures\WinDVD Capture\cap001.bmp                                                                                                        image 1244286     602112         642174        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Pictures\WinDVD Capture\cap013.bmp                                                                                                        image  331830     245760          86070        1
+N:\Tinky-Winky\Archive\Users\Jorich\My Pictures\WinDVD Capture\cap014.bmp                                                                                                        image  397494     397312            182        1
+
+
+N:\TW Tinky-Winky Raw
+
+
+N:\TW Tinky-Winky Win7
+
+
+N:\TW Tinky-Winky Win10
+
+
+N:\TWN Winnie the Pooh
